@@ -4,6 +4,8 @@
 Writes the one-line entry to /output/entry.txt (UTF-8) and prints it.
 The line was picked from 40 candidates (see candidates.txt / candidates.md):
 an empty mug, jealous of the smug water bottle, asking for a refill.
+Verified in pre-submit review: 116 chars / 118 bytes, oneline_score 70,
+explicit 3 p.m. refill ask, twist lands on the final word "hydration".
 """
 import os
 

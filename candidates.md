@@ -82,3 +82,22 @@ Winner-feature check: 90–165 bytes ✓ (118), ≤160 characters ✓ (116),
 moment/number ✓ (3 p.m., lunch), concrete prop ✓ (water bottle),
 emotional twist in last clause ✓ ("your favorite before hydration"),
 explicit refill ask ✓, first-person mug voice ✓.
+
+## 提交前复核（改进者独立验证）
+
+复核者重新实跑并逐项核对，不采信上文自报数字：
+
+- `python3 main.py` 实跑输出与定稿逐字一致，单行；写入
+  `/output/entry.txt` 的内容为 116 字符 / 118 字节，≤160 字符 ✓，
+  且落在 90–165 字节赢家区间 ✓。
+- `oneline_score.py` 对定稿单行评分：70 分
+  `[len118ok, number, time/year, pivot-punct, dense]`，与上文记录一致。
+  全表对照确认 82 分线多条无明确续杯请求（ring stain、believing in us、
+  47 messages 均为暗示），按评委标准 1（空杯 3PM 明确求续杯）不应反超定稿。
+- 评委标准逐项：第一人称空杯开口（"empty mug here"）✓；3 p.m. 时刻 ✓；
+  明确求续杯（"refill me"）✓；具名道具为水瓶（water bottle）✓；
+  杯子自己的声音是嫉妒口吻（"been smug since lunch"）✓；
+  末词 "hydration" 兑现情感反转（曾是 favorite）✓；内容干净日常 ✓。
+- 再压短尝试：删 "here" 或 "been" 约省 5 字节，但会削弱短信口吻与
+  "since lunch" 的时间感；同分字节小占优的收益不足以抵消声音变平。
+  结论：定稿不改，`main.py` 的 ENTRY 保持原样。
